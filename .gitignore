@@ -1,0 +1,9 @@
+# 비밀값: local.properties에는 API 키가 들어간다
+local.properties
+
+# 빌드 결과 (APK 안에도 키가 들어가므로 올리지 않는다)
+.gradle/
+.kotlin/
+build/
+*.apk
+.idea/
